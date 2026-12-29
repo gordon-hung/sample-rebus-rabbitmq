@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SampleRebusRabbitMQ.Application/SampleRebusRabbitMQ.Application.csproj" />
+    <Project Path="src/SampleRebusRabbitMQ.Domain/SampleRebusRabbitMQ.Domain.csproj" />
+    <Project Path="src/SampleRebusRabbitMQ.Infrastructure/SampleRebusRabbitMQ.Infrastructure.csproj" />
+    <Project Path="src/SampleRebusRabbitMQ.SharedKernel/SampleRebusRabbitMQ.SharedKernel.csproj" />
+    <Project Path="src/SampleRebusRabbitMQ.WebApi/SampleRebusRabbitMQ.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SampleRebusRabbitMQ.ApplicationTests/SampleRebusRabbitMQ.ApplicationTests.csproj" Id="d877d09e-47a8-487c-bfea-d554246df637" />
+    <Project Path="tests/SampleRebusRabbitMQ.DomainTests/SampleRebusRabbitMQ.DomainTests.csproj" Id="b74e535d-4a7c-4c07-8760-8b074eb9745b" />
+    <Project Path="tests/SampleRebusRabbitMQ.WebApiTests/SampleRebusRabbitMQ.WebApiTests.csproj" />
+  </Folder>
+</Solution>

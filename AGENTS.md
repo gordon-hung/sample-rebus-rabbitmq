@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-rebus-rabbitmq-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-rebus-rabbitmq**.
 
 ## Read the README first
 
@@ -15,19 +15,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-rebus-rabbitmq-sample`
-- Solution: `GHLearning.RebusRabbitMQSample.slnx`
+- GitHub: `gordon-hung/sample-rebus-rabbitmq`
+- Solution: `SampleRebusRabbitMQ.slnx`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleRebusRabbitMQ.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.RebusRabbitMQSample.Application/GHLearning.RebusRabbitMQSample.Application.csproj` (library/app)
-  - `src/GHLearning.RebusRabbitMQSample.Domain/GHLearning.RebusRabbitMQSample.Domain.csproj` (library/app)
-  - `src/GHLearning.RebusRabbitMQSample.Infrastructure/GHLearning.RebusRabbitMQSample.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.RebusRabbitMQSample.SharedKernel/GHLearning.RebusRabbitMQSample.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.RebusRabbitMQSample.WebApi/GHLearning.RebusRabbitMQSample.WebApi.csproj` (web)
-  - `tests/GHLearning.RebusRabbitMQSample.ApplicationTests/GHLearning.RebusRabbitMQSample.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.RebusRabbitMQSample.DomainTests/GHLearning.RebusRabbitMQSample.DomainTests.csproj` (tests)
-  - `tests/GHLearning.RebusRabbitMQSample.WebApiTests/GHLearning.RebusRabbitMQSample.WebApiTests.csproj` (tests)
+  - `src/SampleRebusRabbitMQ.Application/SampleRebusRabbitMQ.Application.csproj` (library/app)
+  - `src/SampleRebusRabbitMQ.Domain/SampleRebusRabbitMQ.Domain.csproj` (library/app)
+  - `src/SampleRebusRabbitMQ.Infrastructure/SampleRebusRabbitMQ.Infrastructure.csproj` (library/app)
+  - `src/SampleRebusRabbitMQ.SharedKernel/SampleRebusRabbitMQ.SharedKernel.csproj` (library/app)
+  - `src/SampleRebusRabbitMQ.WebApi/SampleRebusRabbitMQ.WebApi.csproj` (web)
+  - `tests/SampleRebusRabbitMQ.ApplicationTests/SampleRebusRabbitMQ.ApplicationTests.csproj` (tests)
+  - `tests/SampleRebusRabbitMQ.DomainTests/SampleRebusRabbitMQ.DomainTests.csproj` (tests)
+  - `tests/SampleRebusRabbitMQ.WebApiTests/SampleRebusRabbitMQ.WebApiTests.csproj` (tests)
 
 ## Build and test
 
@@ -53,7 +53,7 @@ CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/d
 
 Dependencies point inwards: WebApi → Application → Domain. Infrastructure implements the interfaces declared in Domain and SharedKernel.
 
-- **Domain** (`GHLearning.RebusRabbitMQSample.Domain`): entities, domain events and repository interfaces. It must not reference EF Core, Rebus or any other infrastructure package.
+- **Domain** (`SampleRebusRabbitMQ.Domain`): entities, domain events and repository interfaces. It must not reference EF Core, Rebus or any other infrastructure package.
 - **Application**: service interfaces live in `Abstractions/Services` and implementations in `Services`. DTOs are in `Dtos`. Services coordinate domain entities to carry out use cases.
 - **Infrastructure**: EF Core `NotificationDbContext`, persistence entities, repository implementations, `SqlUnitOfWork`, `RebusEventBus` and the Rebus message handlers. The repository maps domain entities to persistence entities and back.
 - **WebApi**: controllers, filters and `Program.cs` only. Controllers receive HTTP requests and call Application interfaces; they contain no business logic.
