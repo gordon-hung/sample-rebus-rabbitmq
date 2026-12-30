@@ -1,6 +1,6 @@
 # sample-rebus-rabbitmq
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-rebus-rabbitmq)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-rebus-rabbitmq)
 
 **English** | [繁體中文](README.zh-TW.md)
 
