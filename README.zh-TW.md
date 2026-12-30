@@ -1,5 +1,7 @@
 # sample-rebus-rabbitmq
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-rebus-rabbitmq)
+
 [English](README.md) | **繁體中文**
 
 採用 **領域驅動設計（DDD）** 的通知服務：以 SQLite（EF Core）儲存通知，並透過 **[Rebus](https://github.com/rebus-org/Rebus)** 經由 **RabbitMQ** 傳送領域事件。

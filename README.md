@@ -1,5 +1,7 @@
 # sample-rebus-rabbitmq
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-rebus-rabbitmq)
+
 **English** | [繁體中文](README.zh-TW.md)
 
 A notification service built with **Domain-Driven Design** that stores notifications in SQLite (EF Core) and sends domain events over **RabbitMQ** with **[Rebus](https://github.com/rebus-org/Rebus)**.
