@@ -1,6 +1,6 @@
 # sample-rebus-rabbitmq
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-rebus-rabbitmq)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-rebus-rabbitmq) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-rebus-rabbitmq&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-rebus-rabbitmq)
 
 **English** | [繁體中文](README.zh-TW.md)
 
