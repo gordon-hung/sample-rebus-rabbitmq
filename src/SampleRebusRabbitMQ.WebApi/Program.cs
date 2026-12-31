@@ -58,7 +58,7 @@ var app = builder.Build();
 using (var scope = app.Services.CreateScope())
 {
 	var db = scope.ServiceProvider.GetRequiredService<NotificationDbContext>();
-	db.Database.EnsureCreated(); // 會自動建立資料表
+	await db.Database.EnsureCreatedAsync().ConfigureAwait(false); // 會自動建立資料表
 }
 
 // Configure the HTTP request pipeline.
@@ -82,4 +82,4 @@ app.Lifetime.ApplicationStarted.Register(() =>
 	bus.Subscribe<NotificationSentEvent>().Wait();
 });
 */
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
