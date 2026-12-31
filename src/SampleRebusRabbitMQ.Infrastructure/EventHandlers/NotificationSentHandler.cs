@@ -9,6 +9,6 @@ public class NotificationSentHandler(
 {
 	public async Task Handle(NotificationSentEvent message)
 	{
-		logger.LogInformation($"[收到通知事件] Id={message.NotificationId}");
+		logger.LogInformation("[收到通知事件] Id={NotificationId}", message.NotificationId);
 	}
 }

@@ -16,6 +16,8 @@ public class EventHandlerTests
 
 		var call = Assert.Single(logger.ReceivedCalls(), x => x.GetMethodInfo().Name == nameof(ILogger.Log));
 		Assert.Contains(id.ToString(), call.GetArguments()[2]!.ToString());
+		var properties = Assert.IsAssignableFrom<IEnumerable<KeyValuePair<string, object?>>>(call.GetArguments()[2]);
+		Assert.Contains(new KeyValuePair<string, object?>("NotificationId", id), properties);
 	}
 
 	[Fact]
